@@ -1,2 +1,2 @@
 **DEV EPOCHS**
-- [EPOCH1_MemGasAllocator](https://github.com/Altgas-io/wiki/wiki/)
+- [EPOCH1_MemGasAllocator](https://github.com/GONT-network/dev-docs/wiki/EPOCH1_MemGasAllocator/)
